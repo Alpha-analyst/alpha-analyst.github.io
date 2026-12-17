@@ -1,0 +1,244 @@
+{
+  "series": {
+    "title": "Alpha Analyst",
+    "subtitle": "The Analyst Chronicles",
+    "katakana": "アルファ・アナリスト",
+    "season": 1,
+    "logline": "A fresh analyst from Kolkata, a pocket drone called Sigma, and one rule: every dataset hides a villain. Each episode is a real project on GitHub.",
+    "author": {
+      "name": "Subhadip Pal",
+      "role": "MBA, Business Analytics and Finance",
+      "city": "Kolkata, India",
+      "github": "https://github.com/Alpha-analyst",
+      "linkedin": "https://www.linkedin.com/in/subhadip-pal-analyst"
+    }
+  },
+  "arcs": [
+    { "id": "training", "title": "Training arc", "blurb": "Alpha learns the basics: models, scrapers and search, one small fight at a time." },
+    { "id": "markets", "title": "Markets arc", "blurb": "Alpha builds the tools an equity analyst lives in: a terminal and a valuation engine." },
+    { "id": "real-world", "title": "Real-world arc", "blurb": "Real companies, real filings, real data. Every number traces back to its source." },
+    { "id": "next", "title": "Next season", "blurb": "Episodes in production. They air here as soon as the repos ship." }
+  ],
+  "episodes": [
+    {
+      "slug": "phishing-detector",
+      "arc": "training",
+      "status": "aired",
+      "title": "The link that wanted your card",
+      "repo": "https://github.com/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information",
+      "live": "https://colab.research.google.com/github/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information/blob/main/finalML.ipynb",
+      "liveLabel": "Run it in Colab",
+      "foe": { "name": "The Mimic", "glyph": "://", "line": "Click me. I look exactly like your bank." },
+      "problem": "Card scams hide behind links that look real. Opening the page to check it is already too late.",
+      "hero": "Then I won't open it. The address itself gives you away.",
+      "build": [
+        "Random Forest with 100 trees",
+        "Seven clues read from the URL: length, HTTPS, dots, keywords, entropy, raw IP host, odd characters",
+        "Gradio app with a probability chart and a running tally"
+      ],
+      "result": { "value": "7 clues", "label": "read from the URL alone. The page is never opened.", "sfx": "SNAP" },
+      "powers": ["Python", "scikit-learn", "Feature engineering", "Gradio"],
+      "recap": "caught phishing links from the address alone"
+    },
+    {
+      "slug": "air-cargo-ml",
+      "arc": "training",
+      "status": "aired",
+      "title": "Five models, one cargo hold",
+      "repo": "https://github.com/Alpha-analyst/Air-cargo-supplyML",
+      "live": "https://colab.research.google.com/github/Alpha-analyst/Air-cargo-supplyML/blob/main/aircargoMl.ipynb",
+      "liveLabel": "Run it in Colab",
+      "foe": { "name": "The Fog of Freight", "glyph": "kg?", "line": "Twenty thousand shipments. Guess how each one travelled." },
+      "problem": "Predict each shipment's mode of transport from cost, weight, volume, timing, weather and handling needs.",
+      "hero": "I won't guess. I'll line up five models and let the test set decide.",
+      "build": [
+        "20,000 shipments, 15 columns, identifiers left out",
+        "Logistic regression, decision tree, random forest, XGBoost and a linear baseline",
+        "80/20 split with standardised features"
+      ],
+      "result": { "value": "69.6%", "label": "test accuracy. The simplest model, logistic regression, came out on top.", "sfx": "THUD" },
+      "powers": ["pandas", "XGBoost", "Model comparison"],
+      "recap": "learned that the simplest model can win"
+    },
+    {
+      "slug": "tripadvisor-scraper",
+      "arc": "training",
+      "status": "aired",
+      "title": "The endless review page",
+      "repo": "https://github.com/Alpha-analyst/trip-advisor-web-scrap-and-review-",
+      "live": "https://colab.research.google.com/github/Alpha-analyst/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb",
+      "liveLabel": "Run it in Colab",
+      "foe": { "name": "The Endless Page", "glyph": "1/∞", "line": "Read my reviews. All of them. One page at a time." },
+      "problem": "Guest reviews are the best customer research a hotel has, and they are spread across endless pages.",
+      "hero": "Sigma, follow the pages. I'll keep the data clean.",
+      "build": [
+        "BeautifulSoup scraper that follows pagination across a list of hotels",
+        "Hotel, location, title, full text, reviewer, date and rating for every review",
+        "Polite pauses between requests, export to Excel"
+      ],
+      "result": { "value": "50", "label": "reviews per hotel, collected into one clean sheet for sentiment work.", "sfx": "SHFF" },
+      "powers": ["Web scraping", "BeautifulSoup", "Data cleaning"],
+      "recap": "turned endless review pages into one clean sheet"
+    },
+    {
+      "slug": "market-agent",
+      "arc": "training",
+      "status": "aired",
+      "title": "Who else is in this market?",
+      "repo": "https://github.com/Alpha-analyst/Market-Agent-",
+      "live": null,
+      "foe": { "name": "The Crowd", "glyph": "???", "line": "Name your rivals. You can't. There are too many of us." },
+      "problem": "Before a pitch or an investment memo, you need the competitor map, and you need it fast.",
+      "hero": "Describe the market and I'll bring you the top five.",
+      "build": [
+        "Streamlit app: industry, keywords and an engagement focus",
+        "Builds one targeted query for Google Custom Search",
+        "Competitor cards with description, website and source"
+      ],
+      "result": { "value": "Top 5", "label": "competitors for any industry, in a few seconds.", "sfx": "ZIP" },
+      "powers": ["Streamlit", "Search APIs", "Market mapping"],
+      "recap": "mapped a market's top rivals in seconds"
+    },
+    {
+      "slug": "alpha-terminal",
+      "arc": "markets",
+      "status": "aired",
+      "title": "The terminal awakens",
+      "repo": "https://github.com/Alpha-analyst/alpha-terminal",
+      "live": "https://alpha-analyst.github.io/alpha-terminal/",
+      "liveLabel": "Open the live demo",
+      "foe": { "name": "The Ticker Storm", "glyph": "▲▼", "line": "Prices, statements, news, risk. All at once. Drown in it." },
+      "problem": "Research tools like Bloomberg cost a fortune. A fresh analyst still needs charts, financials, valuation and risk in one place.",
+      "hero": "Then I'll build my own terminal. Type a ticker, get the whole pack.",
+      "build": [
+        "Command line plus tabs: type TCS DCF and press Enter",
+        "Editable DCF, LBO with cash sweep, Monte Carlo, risk analytics, option Greeks and peers",
+        "Any NSE, BSE or global ticker, with 46 unit tests"
+      ],
+      "result": { "value": "10", "label": "terminal functions, from DES and GP to LBO, RISK and OVME.", "sfx": "BZZT" },
+      "powers": ["Streamlit", "Valuation", "Risk", "Options"],
+      "recap": "built a Bloomberg-style terminal of his own"
+    },
+    {
+      "slug": "dcf-valuation",
+      "arc": "markets",
+      "status": "aired",
+      "title": "The fog of terminal value",
+      "repo": "https://github.com/Alpha-analyst/dcf-valuation",
+      "live": null,
+      "foe": { "name": "The TV Fog", "glyph": "TV", "line": "Three quarters of your value lives in my fog. Price that." },
+      "problem": "Private companies have no share price and no beta. Most DCFs hide how much of the answer rests on the far future.",
+      "hero": "I'll value it two ways and make each method check the other.",
+      "build": [
+        "FCFF forecast with a WACC build-up, betas re-levered from listed peers",
+        "Gordon growth and exit multiple, cross-checked, then blended",
+        "Marketability discount, bear/base/bull scenarios and sensitivity heatmaps"
+      ],
+      "result": { "value": "₹358", "label": "per share for the sample private company, after a 20% marketability discount.", "sfx": "KA-CHING" },
+      "powers": ["DCF", "WACC", "Private valuation", "Python"],
+      "recap": "priced a private company with no share price"
+    },
+    {
+      "slug": "p2p-audit-analytics",
+      "arc": "real-world",
+      "status": "aired",
+      "title": "The twin invoices",
+      "repo": "https://github.com/Alpha-analyst/p2p-audit-analytics",
+      "live": "https://alpha-analyst.github.io/p2p-audit-analytics/",
+      "liveLabel": "Open the dashboard",
+      "foe": { "name": "The Twins", "glyph": "×2", "line": "Same supplier, same amount, same day. Which of us is real?" },
+      "problem": "A UK council paid £247.5m in five months across 125,162 lines. Duplicates and split payments hide in volume like that.",
+      "hero": "Benford, duplicates, splits, weekends. I'll run every test and flag what needs vouching.",
+      "build": [
+        "Rochdale Borough Council's published payments, every line, open licence",
+        "Duplicate, split-payment, Benford's law, calendar, round-amount and concentration tests",
+        "Findings mapped to IIA and ICAI standards, plus a nine-page dashboard"
+      ],
+      "result": { "value": "£0.91m", "label": "in 297 possible duplicate payment groups, flagged for vouching.", "sfx": "FLAG" },
+      "powers": ["Internal audit", "pandas", "Benford's law", "Dashboards"],
+      "recap": "flagged £0.91m of possible duplicate payments"
+    },
+    {
+      "slug": "bny-fpa-model",
+      "arc": "real-world",
+      "status": "aired",
+      "title": "The oracle of guidance",
+      "repo": "https://github.com/Alpha-analyst/bny-fpa-model",
+      "live": "https://alpha-analyst.github.io/bny-fpa-model/",
+      "liveLabel": "Open the live model",
+      "foe": { "name": "The Guidance Oracle", "glyph": "bp", "line": "Revenue up twelve percent. Trust me. Don't check." },
+      "problem": "Forecast a global custody bank's revenue and costs from its own filings, and test the forecast against guidance.",
+      "hero": "Every driver, every fee rate, tied back to the SEC filings.",
+      "build": [
+        "Driver-based model: volume times rate for each fee line, NII from assets and margin",
+        "Base, bull and bear cases with 18 editable drivers",
+        "30 tie-out checks and about 990 live formulas, rebuilt in a browser app"
+      ],
+      "result": { "value": "$22.5bn", "label": "FY2026 base-case revenue, up 12.1%, inside the guidance range.", "sfx": "TICK" },
+      "powers": ["FP&A", "Excel modelling", "SEC filings", "JavaScript"],
+      "recap": "forecast a custody bank from its filings"
+    },
+    {
+      "slug": "bt-capex-investment-reporting",
+      "arc": "real-world",
+      "status": "aired",
+      "title": "The £1.9bn phantom",
+      "repo": "https://github.com/Alpha-analyst/bt-capex-investment-reporting",
+      "live": "https://alpha-analyst.github.io/bt-capex-investment-reporting/",
+      "liveLabel": "Open the results pack",
+      "foe": { "name": "The Phantom", "glyph": "£?", "line": "BT cut guidance by £1.9 billion. Panic." },
+      "problem": "BT's revenue guidance fell by £1.9bn between May and November 2026. A profit warning, or something else?",
+      "hero": "Controls first. Then let's see what actually changed.",
+      "build": [
+        "143 reported figures, each traced to a page of BT's releases",
+        "17 control checks, budget versus actual, and a full-fibre investment case",
+        "Three-year driver forecast checked against guidance, in Excel and a web app"
+      ],
+      "result": { "value": "£1,846m", "label": "of the £1.9bn cut is International leaving the numbers. A change of basis, not a warning.", "sfx": "POOF" },
+      "powers": ["Reporting", "Controls", "Capex", "Investment cases"],
+      "recap": "showed BT's £1.9bn cut was a change of basis"
+    },
+    {
+      "slug": "private-capital-knowledge-hub",
+      "arc": "real-world",
+      "status": "aired",
+      "title": "The library labyrinth",
+      "repo": "https://github.com/Alpha-analyst/private-capital-knowledge-hub",
+      "live": "https://alpha-analyst.github.io/private-capital-knowledge-hub/",
+      "liveLabel": "Ask the library",
+      "foe": { "name": "The Labyrinth", "glyph": "?!", "line": "Thirty-three reports. Find the one figure you need. Before the meeting." },
+      "problem": "Private capital teams drown in reports from Bain, McKinsey, BCG and others, and nobody can find the figure they need.",
+      "hero": "Tag everything, cite every answer, and say I don't know when the library can't answer.",
+      "build": [
+        "33 reports on a six-field taxonomy, 12 one-page briefs with 60 pinned data points",
+        "Question answering that cites report and section, with a refusal rule",
+        "Coverage view of 22 gaps and a tagger for new documents"
+      ],
+      "result": { "value": "87%", "label": "fully right on held-out questions, and it refused all 3 it couldn't answer.", "sfx": "FOUND" },
+      "powers": ["Knowledge management", "Retrieval", "Evaluation", "Private markets"],
+      "recap": "built a library that cites every answer"
+    },
+    {
+      "slug": "glg-expert-call-simulation",
+      "arc": "next",
+      "status": "upcoming",
+      "title": "The expert call",
+      "repo": null,
+      "live": null,
+      "teaser": "One hour with an industry expert. Thirty questions. Which answers move the deal?",
+      "foe": { "name": "Unknown", "glyph": "…", "line": "" },
+      "powers": ["Expert networks", "Due diligence"]
+    },
+    {
+      "slug": "geoai",
+      "arc": "next",
+      "status": "upcoming",
+      "title": "The map that thinks",
+      "repo": null,
+      "live": null,
+      "teaser": "Satellites, coordinates and a geography degree finally meet machine learning.",
+      "foe": { "name": "Unknown", "glyph": "…", "line": "" },
+      "powers": ["GeoAI", "Geospatial data"]
+    }
+  ]
+}

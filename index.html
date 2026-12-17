@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alpha Analyst: the portfolio of Subhadip Pal, told in episodes</title>
+  <meta name="description" content="Every project in Subhadip Pal's finance and analytics portfolio, told as a manga-style episode: the problem, what was built, the result, and links to the code and live apps.">
+  <meta property="og:title" content="Alpha Analyst: The Analyst Chronicles">
+  <meta property="og:description" content="A finance and analytics portfolio told in episodes. Each episode is a real project on GitHub.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%232b4bff'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23fff' font-family='serif'%3E%CE%B1%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#guide">Skip to the episode guide</a>
+
+  <header class="bar" id="bar">
+    <a class="bar-logo" href="#top" aria-label="Back to the cover">α</a>
+    <p class="bar-now" id="bar-now" aria-live="polite">Cover</p>
+    <nav class="bar-nav" aria-label="Episodes">
+      <button type="button" id="prev" class="bar-btn">Previous episode</button>
+      <button type="button" id="next" class="bar-btn">Next episode</button>
+    </nav>
+    <div class="bar-progress" aria-hidden="true"><span id="progress"></span></div>
+  </header>
+
+  <main id="top">
+    <section class="cover" aria-labelledby="cover-title">
+      <div class="cover-text">
+        <p class="cover-season" id="cover-season"></p>
+        <h1 id="cover-title" class="cover-title"><span class="ct-1">Alpha</span><span class="ct-2">Analyst</span></h1>
+        <p class="cover-sub" id="cover-sub"></p>
+        <p class="cover-log" id="cover-log"></p>
+        <div class="cover-actions">
+          <a class="btn btn-ink" id="start" href="#guide">Start from episode 1</a>
+          <a class="btn btn-paper" id="latest" href="#guide">Watch the latest episode</a>
+        </div>
+      </div>
+      <div class="cover-art" id="cover-art">
+        <p class="cover-kana" id="cover-kana" lang="ja"></p>
+      </div>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title" class="guide-title">Episode guide</h2>
+      <div id="guide-list"></div>
+    </section>
+
+    <div id="episodes"></div>
+
+    <section class="author" id="author" aria-labelledby="author-title"></section>
+  </main>
+
+  <noscript><p class="noscript">This page draws its episodes with JavaScript. Turn it on to read the story, or see every project at <a href="https://github.com/Alpha-analyst">github.com/Alpha-analyst</a>.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
