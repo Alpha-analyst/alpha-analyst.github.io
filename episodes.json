@@ -14,10 +14,41 @@
     }
   },
   "arcs": [
-    { "id": "training", "title": "Training arc", "blurb": "Alpha learns the basics: models, scrapers and search, one small fight at a time." },
-    { "id": "markets", "title": "Markets arc", "blurb": "Alpha builds the tools an equity analyst lives in: a terminal and a valuation engine." },
-    { "id": "real-world", "title": "Real-world arc", "blurb": "Real companies, real filings, real data. Every number traces back to its source." },
-    { "id": "next", "title": "Next season", "blurb": "Episodes in production. They air here as soon as the repos ship." }
+    {
+      "id": "training",
+      "title": "Training arc",
+      "blurb": "Alpha learns the basics: models, scrapers and search, one small fight at a time."
+    },
+    {
+      "id": "markets",
+      "title": "Markets arc",
+      "blurb": "Alpha builds the tools an equity analyst lives in: a terminal and a valuation engine."
+    },
+    {
+      "id": "real-world",
+      "title": "Real-world arc",
+      "blurb": "Real companies, real filings, real data. Every number traces back to its source."
+    },
+    {
+      "id": "deal-desk",
+      "title": "Deal desk arc",
+      "blurb": "Alpha takes a seat at the lending and buyout table. Every memo, model and claim gets checked before money moves."
+    },
+    {
+      "id": "control-room",
+      "title": "Control room arc",
+      "blurb": "Risk alarms, fund books, tax data and maps: the numbers that keep a business honest."
+    },
+    {
+      "id": "classroom",
+      "title": "Classroom arc",
+      "blurb": "Alpha turns teacher, for anyone with a phone and no finance background."
+    },
+    {
+      "id": "next",
+      "title": "Next season",
+      "blurb": "Episodes in production. They air here as soon as the repos ship."
+    }
   ],
   "episodes": [
     {
@@ -28,7 +59,11 @@
       "repo": "https://github.com/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information",
       "live": "https://colab.research.google.com/github/Alpha-analyst/Detecting-and-Preventing-Phishing-Attacks-Targeting-Credit-Card-Information/blob/main/finalML.ipynb",
       "liveLabel": "Run it in Colab",
-      "foe": { "name": "The Mimic", "glyph": "://", "line": "Click me. I look exactly like your bank." },
+      "foe": {
+        "name": "The Mimic",
+        "glyph": "://",
+        "line": "Click me. I look exactly like your bank."
+      },
       "problem": "Card scams hide behind links that look real. Opening the page to check it is already too late.",
       "hero": "Then I won't open it. The address itself gives you away.",
       "build": [
@@ -36,8 +71,17 @@
         "Seven clues read from the URL: length, HTTPS, dots, keywords, entropy, raw IP host, odd characters",
         "Gradio app with a probability chart and a running tally"
       ],
-      "result": { "value": "7 clues", "label": "read from the URL alone. The page is never opened.", "sfx": "SNAP" },
-      "powers": ["Python", "scikit-learn", "Feature engineering", "Gradio"],
+      "result": {
+        "value": "7 clues",
+        "label": "read from the URL alone. The page is never opened.",
+        "sfx": "SNAP"
+      },
+      "powers": [
+        "Python",
+        "scikit-learn",
+        "Feature engineering",
+        "Gradio"
+      ],
       "recap": "caught phishing links from the address alone"
     },
     {
@@ -48,7 +92,11 @@
       "repo": "https://github.com/Alpha-analyst/Air-cargo-supplyML",
       "live": "https://colab.research.google.com/github/Alpha-analyst/Air-cargo-supplyML/blob/main/aircargoMl.ipynb",
       "liveLabel": "Run it in Colab",
-      "foe": { "name": "The Fog of Freight", "glyph": "kg?", "line": "Twenty thousand shipments. Guess how each one travelled." },
+      "foe": {
+        "name": "The Fog of Freight",
+        "glyph": "kg?",
+        "line": "Twenty thousand shipments. Guess how each one travelled."
+      },
       "problem": "Predict each shipment's mode of transport from cost, weight, volume, timing, weather and handling needs.",
       "hero": "I won't guess. I'll line up five models and let the test set decide.",
       "build": [
@@ -56,8 +104,16 @@
         "Logistic regression, decision tree, random forest, XGBoost and a linear baseline",
         "80/20 split with standardised features"
       ],
-      "result": { "value": "69.6%", "label": "test accuracy. The simplest model, logistic regression, came out on top.", "sfx": "THUD" },
-      "powers": ["pandas", "XGBoost", "Model comparison"],
+      "result": {
+        "value": "69.6%",
+        "label": "test accuracy. The simplest model, logistic regression, came out on top.",
+        "sfx": "THUD"
+      },
+      "powers": [
+        "pandas",
+        "XGBoost",
+        "Model comparison"
+      ],
       "recap": "learned that the simplest model can win"
     },
     {
@@ -68,7 +124,11 @@
       "repo": "https://github.com/Alpha-analyst/trip-advisor-web-scrap-and-review-",
       "live": "https://colab.research.google.com/github/Alpha-analyst/trip-advisor-web-scrap-and-review-/blob/main/tripadvisor_scraper.ipynb",
       "liveLabel": "Run it in Colab",
-      "foe": { "name": "The Endless Page", "glyph": "1/∞", "line": "Read my reviews. All of them. One page at a time." },
+      "foe": {
+        "name": "The Endless Page",
+        "glyph": "1/∞",
+        "line": "Read my reviews. All of them. One page at a time."
+      },
       "problem": "Guest reviews are the best customer research a hotel has, and they are spread across endless pages.",
       "hero": "Sigma, follow the pages. I'll keep the data clean.",
       "build": [
@@ -76,8 +136,16 @@
         "Hotel, location, title, full text, reviewer, date and rating for every review",
         "Polite pauses between requests, export to Excel"
       ],
-      "result": { "value": "50", "label": "reviews per hotel, collected into one clean sheet for sentiment work.", "sfx": "SHFF" },
-      "powers": ["Web scraping", "BeautifulSoup", "Data cleaning"],
+      "result": {
+        "value": "50",
+        "label": "reviews per hotel, collected into one clean sheet for sentiment work.",
+        "sfx": "SHFF"
+      },
+      "powers": [
+        "Web scraping",
+        "BeautifulSoup",
+        "Data cleaning"
+      ],
       "recap": "turned endless review pages into one clean sheet"
     },
     {
@@ -87,7 +155,11 @@
       "title": "Who else is in this market?",
       "repo": "https://github.com/Alpha-analyst/Market-Agent-",
       "live": null,
-      "foe": { "name": "The Crowd", "glyph": "???", "line": "Name your rivals. You can't. There are too many of us." },
+      "foe": {
+        "name": "The Crowd",
+        "glyph": "???",
+        "line": "Name your rivals. You can't. There are too many of us."
+      },
       "problem": "Before a pitch or an investment memo, you need the competitor map, and you need it fast.",
       "hero": "Describe the market and I'll bring you the top five.",
       "build": [
@@ -95,8 +167,16 @@
         "Builds one targeted query for Google Custom Search",
         "Competitor cards with description, website and source"
       ],
-      "result": { "value": "Top 5", "label": "competitors for any industry, in a few seconds.", "sfx": "ZIP" },
-      "powers": ["Streamlit", "Search APIs", "Market mapping"],
+      "result": {
+        "value": "Top 5",
+        "label": "competitors for any industry, in a few seconds.",
+        "sfx": "ZIP"
+      },
+      "powers": [
+        "Streamlit",
+        "Search APIs",
+        "Market mapping"
+      ],
       "recap": "mapped a market's top rivals in seconds"
     },
     {
@@ -107,7 +187,11 @@
       "repo": "https://github.com/Alpha-analyst/alpha-terminal",
       "live": "https://alpha-analyst.github.io/alpha-terminal/",
       "liveLabel": "Open the live demo",
-      "foe": { "name": "The Ticker Storm", "glyph": "▲▼", "line": "Prices, statements, news, risk. All at once. Drown in it." },
+      "foe": {
+        "name": "The Ticker Storm",
+        "glyph": "▲▼",
+        "line": "Prices, statements, news, risk. All at once. Drown in it."
+      },
       "problem": "Research tools like Bloomberg cost a fortune. A fresh analyst still needs charts, financials, valuation and risk in one place.",
       "hero": "Then I'll build my own terminal. Type a ticker, get the whole pack.",
       "build": [
@@ -115,8 +199,17 @@
         "Editable DCF, LBO with cash sweep, Monte Carlo, risk analytics, option Greeks and peers",
         "Any NSE, BSE or global ticker, with 46 unit tests"
       ],
-      "result": { "value": "10", "label": "terminal functions, from DES and GP to LBO, RISK and OVME.", "sfx": "BZZT" },
-      "powers": ["Streamlit", "Valuation", "Risk", "Options"],
+      "result": {
+        "value": "10",
+        "label": "terminal functions, from DES and GP to LBO, RISK and OVME.",
+        "sfx": "BZZT"
+      },
+      "powers": [
+        "Streamlit",
+        "Valuation",
+        "Risk",
+        "Options"
+      ],
       "recap": "built a Bloomberg-style terminal of his own"
     },
     {
@@ -126,7 +219,11 @@
       "title": "The fog of terminal value",
       "repo": "https://github.com/Alpha-analyst/dcf-valuation",
       "live": null,
-      "foe": { "name": "The TV Fog", "glyph": "TV", "line": "Three quarters of your value lives in my fog. Price that." },
+      "foe": {
+        "name": "The TV Fog",
+        "glyph": "TV",
+        "line": "Three quarters of your value lives in my fog. Price that."
+      },
       "problem": "Private companies have no share price and no beta. Most DCFs hide how much of the answer rests on the far future.",
       "hero": "I'll value it two ways and make each method check the other.",
       "build": [
@@ -134,8 +231,17 @@
         "Gordon growth and exit multiple, cross-checked, then blended",
         "Marketability discount, bear/base/bull scenarios and sensitivity heatmaps"
       ],
-      "result": { "value": "₹358", "label": "per share for the sample private company, after a 20% marketability discount.", "sfx": "KA-CHING" },
-      "powers": ["DCF", "WACC", "Private valuation", "Python"],
+      "result": {
+        "value": "₹358",
+        "label": "per share for the sample private company, after a 20% marketability discount.",
+        "sfx": "KA-CHING"
+      },
+      "powers": [
+        "DCF",
+        "WACC",
+        "Private valuation",
+        "Python"
+      ],
       "recap": "priced a private company with no share price"
     },
     {
@@ -146,7 +252,11 @@
       "repo": "https://github.com/Alpha-analyst/p2p-audit-analytics",
       "live": "https://alpha-analyst.github.io/p2p-audit-analytics/",
       "liveLabel": "Open the dashboard",
-      "foe": { "name": "The Twins", "glyph": "×2", "line": "Same supplier, same amount, same day. Which of us is real?" },
+      "foe": {
+        "name": "The Twins",
+        "glyph": "×2",
+        "line": "Same supplier, same amount, same day. Which of us is real?"
+      },
       "problem": "A UK council paid £247.5m in five months across 125,162 lines. Duplicates and split payments hide in volume like that.",
       "hero": "Benford, duplicates, splits, weekends. I'll run every test and flag what needs vouching.",
       "build": [
@@ -154,8 +264,17 @@
         "Duplicate, split-payment, Benford's law, calendar, round-amount and concentration tests",
         "Findings mapped to IIA and ICAI standards, plus a nine-page dashboard"
       ],
-      "result": { "value": "£0.91m", "label": "in 297 possible duplicate payment groups, flagged for vouching.", "sfx": "FLAG" },
-      "powers": ["Internal audit", "pandas", "Benford's law", "Dashboards"],
+      "result": {
+        "value": "£0.91m",
+        "label": "in 297 possible duplicate payment groups, flagged for vouching.",
+        "sfx": "FLAG"
+      },
+      "powers": [
+        "Internal audit",
+        "pandas",
+        "Benford's law",
+        "Dashboards"
+      ],
       "recap": "flagged £0.91m of possible duplicate payments"
     },
     {
@@ -166,7 +285,11 @@
       "repo": "https://github.com/Alpha-analyst/bny-fpa-model",
       "live": "https://alpha-analyst.github.io/bny-fpa-model/",
       "liveLabel": "Open the live model",
-      "foe": { "name": "The Guidance Oracle", "glyph": "bp", "line": "Revenue up twelve percent. Trust me. Don't check." },
+      "foe": {
+        "name": "The Guidance Oracle",
+        "glyph": "bp",
+        "line": "Revenue up twelve percent. Trust me. Don't check."
+      },
       "problem": "Forecast a global custody bank's revenue and costs from its own filings, and test the forecast against guidance.",
       "hero": "Every driver, every fee rate, tied back to the SEC filings.",
       "build": [
@@ -174,8 +297,17 @@
         "Base, bull and bear cases with 18 editable drivers",
         "30 tie-out checks and about 990 live formulas, rebuilt in a browser app"
       ],
-      "result": { "value": "$22.5bn", "label": "FY2026 base-case revenue, up 12.1%, inside the guidance range.", "sfx": "TICK" },
-      "powers": ["FP&A", "Excel modelling", "SEC filings", "JavaScript"],
+      "result": {
+        "value": "$22.5bn",
+        "label": "FY2026 base-case revenue, up 12.1%, inside the guidance range.",
+        "sfx": "TICK"
+      },
+      "powers": [
+        "FP&A",
+        "Excel modelling",
+        "SEC filings",
+        "JavaScript"
+      ],
       "recap": "forecast a custody bank from its filings"
     },
     {
@@ -186,7 +318,11 @@
       "repo": "https://github.com/Alpha-analyst/bt-capex-investment-reporting",
       "live": "https://alpha-analyst.github.io/bt-capex-investment-reporting/",
       "liveLabel": "Open the results pack",
-      "foe": { "name": "The Phantom", "glyph": "£?", "line": "BT cut guidance by £1.9 billion. Panic." },
+      "foe": {
+        "name": "The Phantom",
+        "glyph": "£?",
+        "line": "BT cut guidance by £1.9 billion. Panic."
+      },
       "problem": "BT's revenue guidance fell by £1.9bn between May and November 2026. A profit warning, or something else?",
       "hero": "Controls first. Then let's see what actually changed.",
       "build": [
@@ -194,8 +330,17 @@
         "17 control checks, budget versus actual, and a full-fibre investment case",
         "Three-year driver forecast checked against guidance, in Excel and a web app"
       ],
-      "result": { "value": "£1,846m", "label": "of the £1.9bn cut is International leaving the numbers. A change of basis, not a warning.", "sfx": "POOF" },
-      "powers": ["Reporting", "Controls", "Capex", "Investment cases"],
+      "result": {
+        "value": "£1,846m",
+        "label": "of the £1.9bn cut is International leaving the numbers. A change of basis, not a warning.",
+        "sfx": "POOF"
+      },
+      "powers": [
+        "Reporting",
+        "Controls",
+        "Capex",
+        "Investment cases"
+      ],
       "recap": "showed BT's £1.9bn cut was a change of basis"
     },
     {
@@ -206,7 +351,11 @@
       "repo": "https://github.com/Alpha-analyst/private-capital-knowledge-hub",
       "live": "https://alpha-analyst.github.io/private-capital-knowledge-hub/",
       "liveLabel": "Ask the library",
-      "foe": { "name": "The Labyrinth", "glyph": "?!", "line": "Thirty-three reports. Find the one figure you need. Before the meeting." },
+      "foe": {
+        "name": "The Labyrinth",
+        "glyph": "?!",
+        "line": "Thirty-three reports. Find the one figure you need. Before the meeting."
+      },
       "problem": "Private capital teams drown in reports from Bain, McKinsey, BCG and others, and nobody can find the figure they need.",
       "hero": "Tag everything, cite every answer, and say I don't know when the library can't answer.",
       "build": [
@@ -214,9 +363,388 @@
         "Question answering that cites report and section, with a refusal rule",
         "Coverage view of 22 gaps and a tagger for new documents"
       ],
-      "result": { "value": "87%", "label": "fully right on held-out questions, and it refused all 3 it couldn't answer.", "sfx": "FOUND" },
-      "powers": ["Knowledge management", "Retrieval", "Evaluation", "Private markets"],
+      "result": {
+        "value": "87%",
+        "label": "fully right on held-out questions, and it refused all 3 it couldn't answer.",
+        "sfx": "FOUND"
+      },
+      "powers": [
+        "Knowledge management",
+        "Retrieval",
+        "Evaluation",
+        "Private markets"
+      ],
       "recap": "built a library that cites every answer"
+    },
+    {
+      "slug": "deallens-ai",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "The buyout that couldn't pay",
+      "cover": "covers/deallens-ai.webp",
+      "repo": "https://github.com/Alpha-analyst/deallens-ai",
+      "live": "https://alpha-analyst.github.io/deallens-ai/",
+      "liveLabel": "Read the IC memos",
+      "foe": {
+        "name": "The Premium Ghost",
+        "glyph": "20x",
+        "line": "Pay twenty times EBITDA. Growth will save you. Probably."
+      },
+      "problem": "Listed Indian companies can look like buyout targets on a slide. A buyer needs to know which ones survive a forensic screen and a real LBO.",
+      "hero": "Fifteen red-flag tests first. Then DCF, comps and an LBO, and one stated rule decides.",
+      "build": [
+        "15 forensic red-flag tests, each with its calculation and the question for management",
+        "DCF with a reverse DCF, trading comparables and an LBO with an IRR grid",
+        "Six NSE companies, 12 years of reported figures, exact Decimal maths"
+      ],
+      "result": {
+        "value": "7-9%",
+        "label": "a year is all today's prices imply, below a 12.5% cost of equity. No buyout reached a 20% IRR.",
+        "sfx": "CLICK"
+      },
+      "powers": [
+        "Private equity",
+        "LBO",
+        "DCF",
+        "Forensic accounting"
+      ],
+      "recap": "screened six buyouts and passed on the expensive ones"
+    },
+    {
+      "slug": "credit-risk-copilot",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "The borrower on thin ice",
+      "cover": "covers/credit-risk-copilot.webp",
+      "repo": "https://github.com/Alpha-analyst/credit-risk-copilot",
+      "live": "https://alpha-analyst.github.io/credit-risk-copilot/",
+      "liveLabel": "Read the credit memos",
+      "foe": {
+        "name": "The Covenant Breaker",
+        "glyph": "2.1x",
+        "line": "My interest is covered. Just about. Lend me more."
+      },
+      "problem": "A credit grade nobody can explain is a grade nobody can challenge. A lender needs to see where every point comes from.",
+      "hero": "Eight factors, fixed bands, every point traced. Then I stress it.",
+      "build": [
+        "Additive scorecard: 8 factors adding up to 100, grades CR1 to CR7",
+        "Stress tests: EBITDA down 20% and 35%, rates up 2 and 3 points",
+        "Credit memo with a recommendation, covenants and the one change that lifts the grade"
+      ],
+      "result": {
+        "value": "CR6",
+        "label": "for KEC International: 36.5 out of 100 and a decline, with every point shown.",
+        "sfx": "STAMP"
+      },
+      "powers": [
+        "Credit risk",
+        "Scorecards",
+        "Stress testing",
+        "Python"
+      ],
+      "recap": "graded six borrowers and declined the one on thin ice"
+    },
+    {
+      "slug": "cfo-copilot",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "Five years on a slider",
+      "cover": "covers/cfo-copilot.webp",
+      "repo": "https://github.com/Alpha-analyst/cfo-copilot",
+      "live": "https://alpha-analyst.github.io/cfo-copilot/",
+      "liveLabel": "Move the drivers",
+      "foe": {
+        "name": "The Straight Line",
+        "glyph": "→",
+        "line": "Next year looks like last year. It always does."
+      },
+      "problem": "Most forecasts draw a straight line from last year. A CFO needs to see what breaks when growth, costs or rates move.",
+      "hero": "Start from the company's own record, then let every driver move.",
+      "build": [
+        "Drivers from 12 years of reported figures: growth, cost structure, capex, working capital, tax",
+        "Base, upside, downside and stress scenarios with debt funding and covenant checks",
+        "Tornado chart of what moves year-3 profit, plus warnings in plain words"
+      ],
+      "result": {
+        "value": "200 days",
+        "label": "of working capital for KEC International, which explains its negative operating cash flow despite rising profit.",
+        "sfx": "WHIRR"
+      },
+      "powers": [
+        "FP&A",
+        "Driver-based planning",
+        "Scenario analysis"
+      ],
+      "recap": "turned six companies' records into five-year plans"
+    },
+    {
+      "slug": "earnings-intelligence",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "The quarter that sounded better",
+      "cover": "covers/earnings-intelligence.webp",
+      "repo": "https://github.com/Alpha-analyst/earnings-intelligence",
+      "live": "https://alpha-analyst.github.io/earnings-intelligence/",
+      "liveLabel": "Read the reports",
+      "foe": {
+        "name": "The Silver Tongue",
+        "glyph": "%?!",
+        "line": "Revenue grew nine percent. Which period? Don't ask."
+      },
+      "problem": "Management commentary can be true word by word and still mislead: the wrong period, a rounded-up margin, a record that isn't one.",
+      "hero": "Every claim against the reported numbers, with the calculation on the table.",
+      "build": [
+        "Rule-based claim checker: supported, contradicted, can't check or vague",
+        "13 quarters of results for Infosys, TCS, Kajaria Ceramics and KEC International",
+        "A list of the bad news the commentary leaves out"
+      ],
+      "result": {
+        "value": "27/27",
+        "label": "statements in the test notes judged the same way as the answer key.",
+        "sfx": "BZZT"
+      },
+      "powers": [
+        "Equity research",
+        "Text parsing",
+        "Python"
+      ],
+      "recap": "held management's words against the numbers"
+    },
+    {
+      "slug": "excel-intelligence",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "The cell that lied",
+      "cover": "covers/excel-intelligence.webp",
+      "repo": "https://github.com/Alpha-analyst/excel-intelligence",
+      "live": "https://alpha-analyst.github.io/excel-intelligence/",
+      "liveLabel": "Read the audit",
+      "foe": {
+        "name": "The Hard-Code",
+        "glyph": "=5800",
+        "line": "I look like a formula. I'm just a number someone typed."
+      },
+      "problem": "One typed number or broken formula can move a valuation, and model reviewers still hunt for them by hand.",
+      "hero": "I'll read every formula like a reviewer, and give a fix for each one.",
+      "build": [
+        "Eleven checks: hard-codes, broken row patterns, short SUMs, circular references, stale values",
+        "Recalculation in exact Decimal maths, checked against LibreOffice",
+        "A reviewed copy of the workbook with every flagged cell coloured and commented"
+      ],
+      "result": {
+        "value": "10/10",
+        "label": "planted mistakes found in a Kajaria Ceramics DCF. The clean copy raised none.",
+        "sfx": "PING"
+      },
+      "powers": [
+        "Financial modelling",
+        "Excel",
+        "Model audit",
+        "Python"
+      ],
+      "recap": "caught every planted mistake in a DCF"
+    },
+    {
+      "slug": "finbench-india",
+      "arc": "deal-desk",
+      "status": "aired",
+      "title": "Can the machine count in crore?",
+      "cover": "covers/finbench-india.webp",
+      "repo": "https://github.com/Alpha-analyst/finbench-india",
+      "live": "https://alpha-analyst.github.io/finbench-india/",
+      "liveLabel": "See the scores",
+      "foe": {
+        "name": "The Confident Guess",
+        "glyph": "₹??",
+        "line": "I don't know the answer. I'll give you one anyway."
+      },
+      "problem": "AI models answer finance questions with confidence, but Indian units, bonus issues and missing facts trip them up.",
+      "hero": "Sixty tasks from real filings and one exact answer key. Let's see who guesses.",
+      "build": [
+        "60 tasks from Infosys and TCS annual reports and NSE prices and corporate actions",
+        "Answer key in exact Decimal maths; scores for accuracy, hallucination and over-caution",
+        "Six tasks with no answer, to catch models that make one up"
+      ],
+      "result": {
+        "value": "66.7%",
+        "label": "for Qwen2.5 7B, the top score. Llama 3.2 3B made up answers on 4 of the 6 tasks that have none.",
+        "sfx": "BEEP"
+      },
+      "powers": [
+        "AI evaluation",
+        "Indian markets",
+        "Python"
+      ],
+      "recap": "tested whether AI can do Indian finance"
+    },
+    {
+      "slug": "bank-kri-dashboard",
+      "arc": "control-room",
+      "status": "aired",
+      "title": "The red light at the bank",
+      "cover": "covers/bank-kri-dashboard.webp",
+      "repo": "https://github.com/Alpha-analyst/bank-kri-dashboard",
+      "live": "https://alpha-analyst.github.io/bank-kri-dashboard/",
+      "liveLabel": "Open the dashboard",
+      "foe": {
+        "name": "The Slow Leak",
+        "glyph": "RAG",
+        "line": "Amber this month, amber next month. Nobody will notice."
+      },
+      "problem": "Operational risk builds quietly in a bank: fraud losses, outages, late returns. It has to reach the right desk in time.",
+      "hero": "Sixteen indicators, clear thresholds, and five rules for who hears about it.",
+      "build": [
+        "16 KRIs across the seven Basel event types, each with an owner and red and amber thresholds",
+        "Five escalation rules, from the KRI owner up to the Board Risk Committee",
+        "Data checks for missing, impossible and copied-forward readings"
+      ],
+      "result": {
+        "value": "12",
+        "label": "escalations still open in the latest month, each routed by a stated rule. Sample bank, invented data.",
+        "sfx": "WEE-OO"
+      },
+      "powers": [
+        "Operational risk",
+        "Basel",
+        "Dashboards",
+        "Python"
+      ],
+      "recap": "built a bank's risk alarm"
+    },
+    {
+      "slug": "hedge-fund-nav-pack",
+      "arc": "control-room",
+      "status": "aired",
+      "title": "The split nobody booked",
+      "cover": "covers/hedge-fund-nav-pack.webp",
+      "repo": "https://github.com/Alpha-analyst/hedge-fund-nav-pack",
+      "live": null,
+      "foe": {
+        "name": "The Phantom Loss",
+        "glyph": "-5%",
+        "line": "Your fund lost money this month. Trust the draft."
+      },
+      "problem": "A draft month-end NAV made a good month look like a loss. Somewhere between the trades and the broker, the books broke.",
+      "hero": "Trades to NAV, line by line, until the broker agrees.",
+      "build": [
+        "Excel workbook from trades and prices to NAV per unit, fees, journals and investor shares",
+        "Reconciliation to a prime broker statement that finds five planted breaks",
+        "14 control checks, matched by a separate Python calculation"
+      ],
+      "result": {
+        "value": "+2.87%",
+        "label": "was the real November return, not -5.34%. One missed 2-for-1 split was worth $1,327,500. Fictional fund.",
+        "sfx": "KLUNK"
+      },
+      "powers": [
+        "Fund accounting",
+        "NAV",
+        "Reconciliation",
+        "Excel"
+      ],
+      "recap": "found the split that turned a gain into a loss"
+    },
+    {
+      "slug": "gst-revenue-dashboard",
+      "arc": "control-room",
+      "status": "aired",
+      "title": "Seven months of tax",
+      "cover": "covers/gst-revenue-dashboard.webp",
+      "repo": "https://github.com/Alpha-analyst/gst-revenue-dashboard",
+      "live": "https://alpha-analyst.github.io/gst-revenue-dashboard/",
+      "liveLabel": "Open the dashboard",
+      "foe": {
+        "name": "The Typo",
+        "glyph": "₹cr",
+        "line": "One mistyped state. Will your total notice?"
+      },
+      "problem": "India's monthly GST reports are provisional and rounded. One wrong figure and every growth rate after it is off.",
+      "hero": "Check every month before it reaches the dashboard, and stop the build if one fails.",
+      "build": [
+        "Eight checks a month that tie states, totals, CGST, SGST, IGST, imports and refunds",
+        "Star schema with SQL views, plus Power Query and DAX for Power BI",
+        "Web dashboard with month, region and state filters and CSV export"
+      ],
+      "result": {
+        "value": "54%",
+        "label": "of gross GST growth came from imports, though imports are only 31% of the total. May to November 2026.",
+        "sfx": "TAK"
+      },
+      "powers": [
+        "Power BI",
+        "DAX",
+        "SQL",
+        "Data quality"
+      ],
+      "recap": "checked seven months of GST before charting them"
+    },
+    {
+      "slug": "geoai-district-atlas",
+      "arc": "control-room",
+      "status": "aired",
+      "title": "The map that thinks",
+      "cover": "covers/geoai-district-atlas.webp",
+      "repo": "https://github.com/Alpha-analyst/geoai-district-atlas",
+      "live": "https://alpha-analyst.github.io/geoai-district-atlas/",
+      "liveLabel": "Open the atlas",
+      "foe": {
+        "name": "The Neighbour Leak",
+        "glyph": "0.64",
+        "line": "Your neighbours answer for you. Your score looks great."
+      },
+      "problem": "Neighbouring districts look alike, so a model tested on random folds can cheat by learning from next door.",
+      "hero": "Hold out whole states. The honest score is the one I report.",
+      "build": [
+        "15 Census 2011 indicators for all 640 districts and an affluence index",
+        "k-means market segments and spatial hot spots with Moran's I and LISA",
+        "Gradient boosting tested with whole states held out, and a list of under-served districts"
+      ],
+      "result": {
+        "value": "0.85",
+        "label": "R² with whole states held out, against 0.90 on random folds. The lower number is the honest one.",
+        "sfx": "ZOOM"
+      },
+      "powers": [
+        "GeoAI",
+        "Spatial statistics",
+        "Machine learning",
+        "Geography"
+      ],
+      "recap": "drew a map that reports its honest score"
+    },
+    {
+      "slug": "quant-finance-games",
+      "arc": "classroom",
+      "status": "aired",
+      "title": "Finance at the tea stall",
+      "cover": "covers/quant-finance-games.webp",
+      "repo": "https://github.com/Alpha-analyst/quant-finance-games",
+      "live": "https://alpha-analyst.github.io/quant-finance-games/",
+      "liveLabel": "Play the games",
+      "foe": {
+        "name": "The Jargon Wall",
+        "glyph": "σ²",
+        "line": "Stochastic. Derivative. Volatility. Still with me?"
+      },
+      "problem": "Quant finance is taught in symbols, and most beginners quit before the first idea makes sense.",
+      "hero": "Then we start with a taxi driver, a mango farmer and a real problem.",
+      "build": [
+        "Show your working: eight cases from probability to Python, each tried by hand first",
+        "Paisa City: a 3D taxi game with eleven jobs, each hiding one money idea",
+        "Free, no sign-up, and it works on a phone"
+      ],
+      "result": {
+        "value": "8 cases",
+        "label": "from probability to derivatives to Python, with every chart worked out live from the story's numbers.",
+        "sfx": "DING"
+      },
+      "powers": [
+        "Teaching",
+        "Quant finance",
+        "JavaScript",
+        "Game design"
+      ],
+      "recap": "taught finance with a taxi and a tea stall"
     },
     {
       "slug": "glg-expert-call-simulation",
@@ -226,19 +754,15 @@
       "repo": null,
       "live": null,
       "teaser": "One hour with an industry expert. Thirty questions. Which answers move the deal?",
-      "foe": { "name": "Unknown", "glyph": "…", "line": "" },
-      "powers": ["Expert networks", "Due diligence"]
-    },
-    {
-      "slug": "geoai",
-      "arc": "next",
-      "status": "upcoming",
-      "title": "The map that thinks",
-      "repo": null,
-      "live": null,
-      "teaser": "Satellites, coordinates and a geography degree finally meet machine learning.",
-      "foe": { "name": "Unknown", "glyph": "…", "line": "" },
-      "powers": ["GeoAI", "Geospatial data"]
+      "foe": {
+        "name": "Unknown",
+        "glyph": "…",
+        "line": ""
+      },
+      "powers": [
+        "Expert networks",
+        "Due diligence"
+      ]
     }
   ]
 }

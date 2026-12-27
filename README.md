@@ -18,8 +18,18 @@ My finance and analytics portfolio, told as a manga. Each project is one episode
 | 8 | Real world | The oracle of guidance | [bny-fpa-model](https://github.com/Alpha-analyst/bny-fpa-model) |
 | 9 | Real world | The £1.9bn phantom | [bt-capex-investment-reporting](https://github.com/Alpha-analyst/bt-capex-investment-reporting) |
 | 10 | Real world | The library labyrinth | [private-capital-knowledge-hub](https://github.com/Alpha-analyst/private-capital-knowledge-hub) |
-| 11 | Next season | The expert call | in production |
-| 12 | Next season | The map that thinks | in production |
+| 11 | Deal desk | The buyout that couldn't pay | [deallens-ai](https://github.com/Alpha-analyst/deallens-ai) |
+| 12 | Deal desk | The borrower on thin ice | [credit-risk-copilot](https://github.com/Alpha-analyst/credit-risk-copilot) |
+| 13 | Deal desk | Five years on a slider | [cfo-copilot](https://github.com/Alpha-analyst/cfo-copilot) |
+| 14 | Deal desk | The quarter that sounded better | [earnings-intelligence](https://github.com/Alpha-analyst/earnings-intelligence) |
+| 15 | Deal desk | The cell that lied | [excel-intelligence](https://github.com/Alpha-analyst/excel-intelligence) |
+| 16 | Deal desk | Can the machine count in crore? | [finbench-india](https://github.com/Alpha-analyst/finbench-india) |
+| 17 | Control room | The red light at the bank | [bank-kri-dashboard](https://github.com/Alpha-analyst/bank-kri-dashboard) |
+| 18 | Control room | The split nobody booked | [hedge-fund-nav-pack](https://github.com/Alpha-analyst/hedge-fund-nav-pack) |
+| 19 | Control room | Seven months of tax | [gst-revenue-dashboard](https://github.com/Alpha-analyst/gst-revenue-dashboard) |
+| 20 | Control room | The map that thinks | [geoai-district-atlas](https://github.com/Alpha-analyst/geoai-district-atlas) |
+| 21 | Classroom | Finance at the tea stall | [quant-finance-games](https://github.com/Alpha-analyst/quant-finance-games) |
+| 22 | Next season | The expert call | in production |
 
 ## Add a new episode
 

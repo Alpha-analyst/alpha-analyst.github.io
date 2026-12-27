@@ -1,7 +1,7 @@
 // Checks episodes.json before it goes live: run with `node --test`.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
 import { prepare } from "../app.js";
 import { alphaSVG, foeSVG, sigmaSVG, silhouetteSVG } from "../art.js";
 
@@ -41,4 +41,8 @@ test("art renders valid-looking SVG and escapes glyphs", () => {
   }
   assert.ok(foeSVG({ slug: "x", glyph: "<&>", name: "T" }).includes("&lt;&amp;&gt;"));
   assert.equal(foeSVG({ slug: "same", glyph: "a", name: "n" }), foeSVG({ slug: "same", glyph: "a", name: "n" }));
+});
+
+test("every cover file exists", () => {
+  for (const ep of data.episodes) if (ep.cover) assert.ok(existsSync(new URL(`../${ep.cover}`, import.meta.url)), `${ep.slug}: ${ep.cover} is missing`);
 });

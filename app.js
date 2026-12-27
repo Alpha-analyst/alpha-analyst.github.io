@@ -24,6 +24,7 @@ export function prepare(data) {
       if (!ep.result?.value || !ep.result?.label) problems.push(`${where}: result needs value and label`);
     } else if (!ep.teaser) problems.push(`${where}: an upcoming episode needs a teaser`);
     for (const key of ["repo", "live"]) if (ep[key] && !/^https:\/\//.test(ep[key])) problems.push(`${where}: ${key} must start with https://`);
+    if (ep.cover && !/^covers\/[a-z0-9-]+\.webp$/.test(ep.cover)) problems.push(`${where}: cover must be covers/<name>.webp`);
   });
   const episodes = data.episodes.map((ep, i) => ({ ...ep, number: i + 1 }));
   return { ...data, episodes, problems };
@@ -97,7 +98,11 @@ function renderEpisode(ep, prev, arcTitle) {
     ep.live ? `<a class="btn btn-spot" href="${esc(ep.live)}" rel="noopener">${esc(ep.liveLabel || "Open the live app")}</a>` : "",
   ].join("");
 
-  return `<article class="ep" id="ep-${esc(ep.slug)}" data-number="${ep.number}" data-title="${esc(ep.title)}" aria-labelledby="t-${esc(ep.slug)}">
+  const cover = ep.cover
+    ? `<figure class="panel p-cover"><img src="${esc(ep.cover)}" width="1280" height="720" loading="lazy" decoding="async" alt="Cover for episode ${ep.number}, ${esc(ep.title)}: Alpha faces ${esc(ep.foe.name)}."></figure>`
+    : "";
+  return `<article class="ep${ep.cover ? " has-cover" : ""}" id="ep-${esc(ep.slug)}" data-number="${ep.number}" data-title="${esc(ep.title)}" aria-labelledby="t-${esc(ep.slug)}">
+    ${cover}
     <div class="panel p-title">
       <p class="ep-num"><span class="ep-num-word">Episode</span> <span class="ep-num-big">${ep.number}</span></p>
       <p class="ep-arc">${esc(arcTitle)}</p>

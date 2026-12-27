@@ -143,6 +143,9 @@ a { color: inherit; }
     "links links";
   padding: var(--gutter); background: var(--ink);
 }
+.ep.has-cover { grid-template-areas: "cover cover" "title title" "foe hero" "result result" "links links"; }
+.p-cover { grid-area: cover; margin: 0; padding: 0; overflow: hidden; }
+.p-cover img { display: block; width: 100%; height: auto; }
 .panel { position: relative; background: var(--paper); padding: clamp(16px, 2.4vw, 28px); }
 .p-title { grid-area: title; display: grid; grid-template-columns: auto 1fr; grid-template-rows: auto auto auto; column-gap: clamp(16px, 3vw, 36px); align-items: end; }
 .ep-num { grid-row: 1 / span 3; display: flex; flex-direction: column; align-items: flex-start; }
@@ -247,6 +250,7 @@ a { color: inherit; }
   .arc-head { border-right: 0; border-bottom: var(--line) solid var(--ink); }
   .guide { padding: 0 10px; }
   .ep { grid-template-columns: 1fr; grid-template-areas: "title" "foe" "hero" "result" "links"; margin-inline: 0; }
+  .ep.has-cover { grid-template-areas: "cover" "title" "foe" "hero" "result" "links"; }
   .ep.ep-upcoming { grid-template-areas: "title" "soon"; }
   .p-title { grid-template-columns: 1fr; }
   .ep-num { grid-row: auto; flex-direction: row; align-items: baseline; gap: 10px; }
